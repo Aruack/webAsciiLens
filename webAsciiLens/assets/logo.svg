@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="webAsciiLens logo">
+  <defs>
+    <linearGradient id="wal-stroke" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="52%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="wal-surface" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121829"/>
+      <stop offset="100%" stop-color="#090D18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp architectural container -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#wal-surface)" stroke="url(#wal-stroke)" stroke-width="2"/>
+
+  <!-- Precision corner calibration marks (pixel grid nod) -->
+  <path d="M13 19V14C13 13.4477 13.4477 13 14 13H19" stroke="#8B5CF6" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M51 19V14C51 13.4477 50.5523 13 50 13H45" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M13 45V50C13 50.5523 13.4477 51 14 51H19" stroke="#EC4899" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M51 45V50C51 50.5523 50.5523 51 50 51H45" stroke="#8B5CF6" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Optical lens ring -->
+  <circle cx="32" cy="32" r="13.5" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="13.5" stroke="url(#wal-stroke)" stroke-width="2.2" stroke-dasharray="28 14 18 14" stroke-linecap="round"/>
+
+  <!-- Clean geometric @ glyph -->
+  <text x="32" y="38.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" font-size="18.5" fill="#F8FAFC">@</text>
+
+  <!-- Minimal RGB pixel triad -->
+  <rect x="24" y="52.5" width="4" height="2.4" rx="1" fill="#8B5CF6"/>
+  <rect x="30" y="52.5" width="4" height="2.4" rx="1" fill="#22D3EE"/>
+  <rect x="36" y="52.5" width="4" height="2.4" rx="1" fill="#EC4899"/>
+</svg>
